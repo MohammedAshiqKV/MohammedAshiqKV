@@ -16,9 +16,9 @@ I bring approximately two years of combined experience in AI research, data anal
 
 ## Featured portfolio
 
-*Project repositories are being prepared for publication.*
+*Banking IDP is published; the facilities chatbot repository is being prepared.*
 
-- **Banking Intelligent Document Processing** — synthetic PDF invoice extraction, schema and arithmetic validation, review routing, Excel/JSON exports and regression testing. Local prototype with optional AI adapters.
+- **[Banking Intelligent Document Processing](https://github.com/MohammedAshiqKV/banking-idp-portfolio)** — synthetic PDF invoice extraction, schema and arithmetic validation, review routing, Excel/JSON exports and regression testing. Local prototype with optional AI adapters.
 - **Facilities Management AI Chatbot** — fictional FAQ assistant with local retrieval, optional LLM draft generation, Streamlit UI, fallback handling and unit tests. Portfolio prototype; live API integration is not verified.
 
 ## Technical skills
